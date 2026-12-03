@@ -1,0 +1,23 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.meny {
+  background-color: #2b7cfc;
+  padding: 20px;
+}
+
+.info {
+  background-color: #468bfa;
+  padding: 20px;
+}
+
+.tid {
+  background-color: #6aa0f7;
+  padding: 20px;
+}
+
+.bild {
+  background-color: #97befc;
+  padding: 20px;
+}
